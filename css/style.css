@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+  font-family: 'bootstrap-icons';
+  src: url('../fonts/bootstrap-icons.woff2') format('woff2'),
+       url('../fonts/bootstrap-icons.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'RobotoLight';
+  src: url('./fonts/Roboto-Light.ttf') format('truetype');
+  font-style: normal;
+}
+
+body {
+  font-family: 'RobotoLight', sans-serif;
+  background-color: #f8f9fa;
+
+}
+
+.nav-link {
+  color: #666;
+  font-weight: 300;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: #333;
+}
+
+#cart-btn:hover,
+#shop-btn:hover{
+    background-color: #ff6f00;
+    color: white;
+    border: none;
+}
+
+.carousel-item img {
+  max-height: 300px;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.card {
+  border: none;
+  border-radius: 8px;
+}
+
+.card-img-top {
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  padding: 10px;
+  height: 200px;
+  object-fit: contain;
+}
+
+.card-img-top-maior {
+  height: 100%;
+  object-fit: contain;
+  padding: 10px;
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  padding: 10px;
+  
+}
+
+.card-body .d-flex {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 576px) {
+  .card-body .text-warning i {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TED Eletrônicos</title>
+    <link rel="stylesheet" href="/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="/css/bootstrap-icons.css">
+</head>
+
+<body style="background-color: #f8f9fa;">
+    <header class="bg-light shadow-sm">
+        <nav class="navbar navbar-expand-lg container">
+            <a class="navbar-brand fw-bold" href="#">TED Eletrônicos</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-between" id="menuNav">
+                <form class="d-flex my-3 my-lg-0">
+                    <input class="form-control" type="search" placeholder="Search...">
+                </form>
+
+                <ul class="navbar-nav gap-3 align-items-center fs-5">
+                    <li class="nav-item" class="nav-link">Home</li>
+                    <span class="text-muted d-none d-lg-inline">|</span>
+                    <li class="nav-item" class="nav-link">About</li>
+                    <span class="text-muted d-none d-lg-inline">|</span>
+                    <li class="nav-item" class="nav-link">Shop</li>
+                    <span class="text-muted d-none d-lg-inline">|</span>
+                    <li class="nav-item" class="nav-link">Help</li>
+                </ul>
+
+                <button class="btn btn-dark d-flex align-items-center gap-2" id="cart-btn">
+                    <i class="bi bi-cart3"></i> Your Cart
+                </button>
+            </div>
+        </nav>
+
+        <section class="text-center py-5">
+            <h2 class="mb-4">Tagline describing your e-shop</h2>
+
+            <div class="container d-flex justify-content-center gap-3 flex-wrap mb-4">
+                <img src="img/produto1-celular.jpg" class="img-fluid" style="width: 150px;" alt="Produto">
+                <img src="img/produto2-placadevideo.jpg" class="img-fluid" style="width: 150px;" alt="Produto">
+                <img src="img/produto3-notebook.jpg" class="img-fluid" style="width: 150px;" alt="Produto">
+            </div>
+
+            <a class="btn btn-dark" id="shop-btn">Shop Now</a>
+        </section>
+
+    </header>
+
+    <main class="bg-white">
+        <section class="container py-5">
+            <h2 class="text-center mb-4">Featured Products</h2>
+
+            <div id="carouselExampleRide" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col-6">
+                                <img src="/img/produto1-slider.png" class="d-block w-100" alt="Produto 1">
+                            </div>
+
+                            <div class="col-6">
+                                <img src="/img/produto2-slider.jpg" class="d-block w-100" alt="Produto 2">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-6">
+                                <img src="/img/produto3-slider.jpg" class="d-block w-100" alt="Produto 3">
+                            </div>
+
+                            <div class="col-6">
+                                <img src="/img/produto4-slider.jpg" class="d-block w-100" alt="Produto 4">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-6">
+                                <img src="/img/produto5-slider.jpg" class="d-block w-100" alt="Produto 5">
+                            </div>
+
+                            <div class="col-6">
+                                <img src="/img/produto1-slider.png" class="d-block w-100" alt="Produto 1">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide"
+                    data-bs-slide="prev">
+                    <i class="bi bi-chevron-left text-warning fs-1"></i>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide"
+                    data-bs-slide="next">
+                    <i class="bi bi-chevron-right text-warning fs-1"></i>
+                </button>
+            </div>
+
+            </div>
+        </section>
+
+        <section class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h3 class="mb-2">Newsletter</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam laborum veniam magni quis
+                        consectetur ex, totam debitis commodi omnis esse quia unde doloremque ipsam, numquam autem
+                        soluta repudiandae tenetur ab?</p>
+                </div>
+
+                <div class="col-md-6">
+                    <fom class="d-flex">
+                        <input type="email" class="form-control me-2" placeholder="Email address" required>
+                        <button type="submit" class="btn btn-secondary">Subscribe</button>
+                    </fom>
+                </div>
+            </div>
+        </section>
+
+        <section class="container py-5">
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <a class="text-decoration-none text-dark">
+                        <div class="card h-100">
+                            <img src="/img/produto1-celular.jpg" class="card-img-top-maior" alt="Produto 1">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between">
+                                    <h5 class="card-title mb-0">CELL PHONE</h5>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                        <i class="bi bi-star"></i>
+                                    </div>
+                                </div>
+                                <p class="mt-2">$300</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-8 d-flex flex-column justify-content-between">
+                    <div class="row g-4">
+                        <div class="col-6 ">
+                            <div class="text-decoration-none text-dark">
+                                <div class="card h-100 ">
+                                    <img src="/img/produto2-placadevideo.jpg" class="card-img-top" alt="Produto 2">
+                                    <div class="card-body">
+                                        <div class="d-flex justify-content-between">
+                                            <h5 class="card-title mb-0">VIDEO CARD</h5>
+                                            <div class="text-warning">
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star"></i>
+                                                <i class="bi bi-star"></i>
+                                            </div>
+                                        </div>
+                                        <p class="mt-2">$100</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6">
+                            <div class="text-decoration-none text-dark">
+                                <div class="card h-100">
+                                    <img src="/img/produto3-notebook.jpg" class="card-img-top" alt="Produto 3">
+                                    <div class="card-body">
+                                        <div class="d-flex justify-content-between">
+                                            <h5 class="card-title mb-0">NOTEBOOK</h5>
+                                            <div class="text-warning">
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-half"></i>
+                                            </div>
+                                        </div>
+                                        <p class="mt-2">$500</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6">
+                            <div class="text-decoration-none text-dark">
+                                <div class="card h-100">
+                                    <img src="/img/produto4-Smartwatch.png" class="card-img-top" alt="Produto 4">
+                                    <div class="card-body">
+                                        <div class="d-flex justify-content-between">
+                                            <h5 class="card-title mb-0">SMARTWATCH</h5>
+                                            <div class="text-warning">
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-half"></i>
+                                                <i class="bi bi-star"></i>
+                                            </div>
+                                        </div>
+                                        <p class="mt-2">$150</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6">
+                            <div class="text-decoration-none text-dark">
+                                <div class="card h-100">
+                                    <img src="/img/produto6-Fonedeouvido.jpg" class="card-img-top" alt="Produto 5">
+                                    <div class="card-body">
+                                        <div class="d-flex justify-content-between">
+                                            <h5 class="card-title mb-0">HEADSET</h5>
+                                            <div class="text-warning">
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star"></i>
+                                            </div>
+                                        </div>
+                                        <p class="mt-2">$200</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white pt-5">
+        <section class="container text-center p-5">
+            <h3>About Your Shop</h3>
+            <p>We are TED Eletrônicos, specializing in high-tech products. We work with quality and commitment,
+                delivering the best solutions for our customers.</p>
+        </section>
+
+        <section class="container pb-5">
+            <div class="row text-center text-md-start">
+                <div class="col-md-3 mb-3">
+                    <p>1717 Harrison St, San Francisco, CA 94103, USA</p>
+                </div>
+
+                <div class="col-md-2 mb-3">
+                    <h6>MAIN MENU</h6>
+                    <ul class="list-unstyled">
+                        <li class="text-white text-decoration-none">Home</li>
+                        <li class="text-white text-decoration-none">About</li>
+                        <li class="text-white text-decoration-none">Shop</li>
+                        <li class="text-white text-decoration-none">Help</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-2 mb-3">
+                    <h6>COMPANY</h6>
+                    <ul class="list-unstyled">
+                        <li class="text-white text-decoration-none">The
+                                Company</li>
+                        <li class="text-white text-decoration-none">Careers</li>
+                        <li class="text-white text-decoration-none">Press</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-2 mb-3">
+                    <h6>DISCOVER</h6>
+                    <ul class="list-unstyled">
+                        <li class="text-white text-decoration-none">The Team</li>
+                        <li class="text-white text-decoration-none">Our History</li>
+                        <li class="text-white text-decoration-none">Brand Motto</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 mb-3">
+                    <h6>FIND US ON</h6>
+                    <ul class="list-unstyled">
+                        <li class="text-white text-decoration-none">Facebook</li>
+                        <li class="text-white text-decoration-none">Twitter</li>
+                        <li class="text-white text-decoration-none">Instagram</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="text-center py-3 border-top border-light">
+            <small>© 2025 TED Electronics - All rights reserved</small>
+        </div>
+    </footer>
+
+    <script src="/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
